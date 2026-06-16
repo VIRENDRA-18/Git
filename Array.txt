@@ -1,1 +1,3 @@
 Today i learn about Arry data structure
+
+learn Array method like map, filter and reduce
